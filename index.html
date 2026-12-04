@@ -558,6 +558,9 @@
   /* TIERRAS (subtítulo estilo Orlando — agrupa, no colapsa) */
   .section-label { font-size: 0.72rem; letter-spacing: 2.5px; text-transform: uppercase; color: var(--texto-suave); margin-bottom: 0.8rem; margin-top: 1.5rem; font-weight: 700; }
   .section-label:first-child { margin-top: 0.4rem; }
+  .temporada-box { border: 2px dashed #c9a96e; border-radius: 16px; padding: 0.9rem 0.8rem 0.3rem; margin: 0.4rem 0 1.2rem; background: linear-gradient(135deg, #fdf3f5 0%, #f1f8f2 100%); }
+  .temporada-titulo { font-weight: 800; font-size: 0.95rem; color: #a8324a; letter-spacing: 0.5px; }
+  .temporada-fechas { font-size: 0.78rem; color: #3f7a4f; font-weight: 600; margin: 0.15rem 0 0.7rem; }
 
   /* ALTURAS */
   .altura-row { display: flex; align-items: center; justify-content: space-between; padding: 0.65rem 0; border-bottom: 1px solid var(--lavanda-light); gap: 0.75rem; }
@@ -2113,6 +2116,26 @@
           <p>Los horarios aparecen en la app cerca de la fecha de viaje. Mis MUST: el cierre nocturno + los shows en teatro. Llegá 15-20 min antes para conseguir buen lugar.</p>
         </div>
 
+        <div class="temporada-box">
+          <div class="temporada-titulo">🎄 Temporada de Navidad</div>
+          <div class="temporada-fechas">Solo del 7 de noviembre de 2026 al 6 de enero de 2027</div>
+          <div class="atraccion" onclick="toggleAtraccion(this)">
+                <div class="atraccion-header">
+                  <div class="atraccion-titulo">
+                    <span class="emoji">🎄</span>
+                    <div class="atraccion-titulo-inner">
+                      <span class="nombre">Ring in the Season with Anna and Elsa</span>
+                      <div class="badges"><span class="badge badge-show">🎭 Show</span></div>
+                    </div>
+                  </div>
+                  <span class="chevron">▼</span>
+                </div>
+                <div class="atraccion-body">
+                  <p>El show de <strong>Navidad</strong> del World of Frozen, en su primera temporada navideña: <strong>del 7 de noviembre de 2026 al 6 de enero de 2027</strong>. Anna y Elsa aparecen sobre el fiordo (Arendelle Bay) con sus vestidos de invierno nuevos y cantan las canciones de <em>Olaf's Frozen Adventure</em>, mientras cae nieve sobre el pueblo. Es cortito (~7 min) y se hace <strong>varias veces por día, de 13 h a 18 h aprox.</strong> — chequeá los horarios en la app. Se ve parado desde la orilla, sin reserva.</p>
+                </div>
+              </div>
+        </div>
+
         <div class="section-label" style="margin-top:0.4rem;">🌙 Cierre nocturno</div>
         <div class="atraccion" onclick="toggleAtraccion(this)">
                 <div class="atraccion-header">
@@ -2358,21 +2381,6 @@
                 <div class="atraccion-body">
                   <img class="atraccion-foto" src="fotos/arendelle-celebration.jpg" alt="A Celebration in Arendelle" loading="lazy" onerror="this.style.display='none'">
                   <p>Espectáculo al aire libre sobre el lago de World of Frozen: Anna, Elsa, Kristoff y Olaf aparecen en embarcaciones y en el escenario del fiordo, con música en vivo y las canciones de las películas. Se hace varias veces por día y no necesita reserva ni fila: se ve parado desde la orilla. Al ser afuera, depende del clima. Es distinto al cierre nocturno, que se hace sobre la misma zona pero con luces y proyecciones.</p>
-                </div>
-              </div>
-        <div class="atraccion" onclick="toggleAtraccion(this)">
-                <div class="atraccion-header">
-                  <div class="atraccion-titulo">
-                    <span class="emoji">🎄</span>
-                    <div class="atraccion-titulo-inner">
-                      <span class="nombre">Ring in the Season with Anna and Elsa</span>
-                      <div class="badges"><span class="badge badge-show">🎭 Show</span></div>
-                    </div>
-                  </div>
-                  <span class="chevron">▼</span>
-                </div>
-                <div class="atraccion-body">
-                  <p>El show de <strong>Navidad</strong> del World of Frozen, en su primera temporada navideña: <strong>del 7 de noviembre de 2026 al 6 de enero de 2027</strong>. Anna y Elsa aparecen sobre el fiordo (Arendelle Bay) con sus vestidos de invierno nuevos y cantan las canciones de <em>Olaf's Frozen Adventure</em>, mientras cae nieve sobre el pueblo. Es cortito (~7 min) y se hace <strong>varias veces por día, de 13 h a 18 h aprox.</strong> — chequeá los horarios en la app. Se ve parado desde la orilla, sin reserva.</p>
                 </div>
               </div>
 
